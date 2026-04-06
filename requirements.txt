@@ -1,0 +1,10 @@
+# Core Python dependencies for local Odoo module development/testing.
+# Install with:
+#   pip install -r requirements.txt
+
+requests
+phonenumbers
+num2words
+ofxparse
+python-dateutil
+pytz
